@@ -51,6 +51,15 @@ Worth pointing out is that the preset name ('*ExampleBodyPreset*') contains the 
 
 In case you haven't noticed, the sliders are identical to those found in XMLs, only additionally divided by 100 (value of 50 in XML = 0.50 in templates.ini).
 
+## 💠 Performance & Limitations
+✔️ Doesn't affect performance.
+
+✔️ Relatively simple once you understand it.
+
+❌ Limited to 128 body presets.
+
+❌ Permanent character changes - once you first *activate* BodyGen on your save, and it changes the body preset of a character, that preset is constant for that character on that save. The only way to change it is to manually edit the character's appearance and/or revert to the save where BodyGen was not active.
+
 ## 🤔 Do I need it?
 You're the boss of your own load order. You decide for yourself.
 
