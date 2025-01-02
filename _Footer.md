@@ -3,6 +3,6 @@
 </p>
 <p align="center">
   <a href="https://ko-fi.com/rubberduck01">
-    <img src="https://github.com/user-attachments/assets/f4034d63-0b14-4a4e-9659-f57276bb1657" width="330" />
+    <img src="https://github.com/user-attachments/assets/f4034d63-0b14-4a4e-9659-f57276bb1657" width="290" />
   </a>
 </p>
