@@ -31,6 +31,8 @@ This Wiki contains everything you need to know about **BodyGen** in **Fallout 4*
 - 🤷‍♂️ [FAQ](FAQ)
 - 🐞 [Reporting Bugs and Issues](Report)
 - 📋 [Changelog](Changelog)
+- ☕ [Support the Dev](KoFi)
+- ⚖️ [GNU GENERAL PUBLIC LICENSE V3](License)
 
 ## 🔥 What's New?
 - **v1.0.0**: Initial release of RD's PowerMorph Generator!
