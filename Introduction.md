@@ -36,6 +36,6 @@ Anyway, enough with my own self-dialogue. The real deal is further, *deeper* wit
 ---
 
 <p align="center">
-  Continue?<br>
-  <a href="Home">⏏️ No, return to Home</a> <a href="BodyGen">Next ⏭️</a>
+  Next up: 🧠 BodyGen - Everything You Need to Know<br>
+  <a href="Home">[X] Return to Home</a> <a href="BodyGen">Continue >>></a>
 </p>
