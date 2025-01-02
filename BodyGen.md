@@ -2,7 +2,7 @@
 **BodyGen** is a *part* of [LooksMenu](https://www.nexusmods.com/fallout4/mods/12631) that allows you to apply different body presets to in-game characters.
 
 ## 💪 Advantages of BodyGen
-It allows you to *diverse* your game world. Every NPC will have a different body (preset), which is both realistic and *immersive*.
+It allows you to *diversify* your game world. Every NPC will have a different body (preset), which is both realistic and *immersive*.
 
 On top of that, you can set the specific (Unique) NPCs to have a certain body preset - you're in full control! This is mostly used on Companions, but nothing stops you from applying it to other, *unique, but not so unique*, NPCs.
 
