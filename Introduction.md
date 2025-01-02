@@ -26,7 +26,7 @@ Now, **BodyGen** can work with that; but the problem arises when you try it (Bod
 
 Well, fellow traveller, that's the problem for **PowerMorph** to solve! 😉
 
-## 💡 Solution
+## 💡 The Solution
 It's pretty simple and obvious - create a tool that both simplifies the creation of required BodyGen files (more on that in [BodyGen explanation](BodyGen)) and handles/eliminates the old requirement of *Zeroed Presets* meshes.
 
 In other words, enjoy BodyGen's diversity while not touching your existing meshes.
