@@ -7,7 +7,7 @@
   🌟 Welcome to the RD's PowerMorph Generator Official Wiki! 🌟
 </p>
 
-# 📗 Official RD's PowerMorph Documentation
+# 📗 Official RD's PowerMorph Generator Documentation
 
 **RD's PowerMorph Generator**: Fallout 4 BodyGen - *simplified*!
 
@@ -31,7 +31,7 @@ This Wiki contains everything you need to know about **BodyGen** in **Fallout 4*
 - 🤷‍♂️ [FAQ](FAQ)
 - 🐞 [Reporting Bugs and Issues](Report)
 - 📋 [Changelog](Changelog)
-- ☕ [Support the Dev](KoFi)
+- ☕ [Support the Dev](Kofi)
 - ⚖️ [GNU GENERAL PUBLIC LICENSE V3](License)
 
 ## 🔥 What's New?
