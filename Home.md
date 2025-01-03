@@ -17,7 +17,7 @@ This Wiki contains everything you need to know about **BodyGen** in **Fallout 4*
 
 ## 🚀 Quick Start
 
-- Are you familiar with **BodyGen**? As-in, you know what it does and offers? If you do, head over to [Requirements](Requirements) and [Installation](Installation) to start!
+- Are you familiar with **BodyGen**? As-in, you know what it does and offers? If you do, check the [Requirements](Requirements) and head over to [Installation](Installation) to start!
 - Completely new here? No problem! I'd recommend reading this documentation completely, as I'll try to keep everything simple and easy to understand (as well as easy to follow!). Get yourself a cup of coffee ☕, relax and read on! 🤓
 - Want to help improve this tool? Check out the [Contributing](Contributions) guide! 🙌
 
