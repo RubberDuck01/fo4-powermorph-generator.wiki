@@ -27,7 +27,7 @@ This Wiki contains everything you need to know about **BodyGen** in **Fallout 4*
 - 🛠️ [Requirements](Requirements)
 - 🚀 [Installation](Installation)
 - 📖 [Usage Guide](PowerMorph)
-- 🤷‍♂️ [FAQ](FAQ)
+- 🤷 [FAQ](FAQ)
 - 🐞 [Reporting Bugs and Issues](Report)
 - 🤝 [Contributing](Contributions)
 - 📋 [Changelog](Changelog)
