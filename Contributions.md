@@ -43,8 +43,8 @@ While I appreciate the enthusiasm, I kindly ask that you **do not submit pull re
 
 If you'd like something implemented, but don't have the required coding experience, [open a new GitHub Issue](https://github.com/RubberDuck01/fo4-powermorph-generator/issues) to write and explain the requested feature.
 
-## 🔄 Licensing
-This project is licensed under the [GNU General Public License v3](License). By contributing, you agree that your contributions will also be licensed under the same license.
+## 📜 Licensing
+This project is licensed under the [GNU General Public License v3](License), which means it's free and open source. By contributing, you agree that your work will also be licensed under the same GNU GPL v3 license.
 
 ## 🙏 A Big Thank You!
 Your contributions make a big difference! Whether you’re reporting a bug, sharing ideas, or helping with documentation, you’re an essential part of this project. Sincerely, thank you! 💜
