@@ -1,7 +1,7 @@
 # 🚀 PowerMorph Installation
 **PowerMorph** doesn't have an installer. To get it working, it's as easy as simply extracting the archive and then running the binary file (.exe, in Windows operating systems).
 
-## 🐾 Step by Step
+## 🐾 Step-by-Step
 1️⃣ From the [Releases page here on GitHub](Releases), download either ✈️ SC (independent) or 🛩️ FD (requires [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)) edition of the tool. Both are provided as 📦 compressed archives in **.7z** format, so I'd recommend downloading and installing **[7Zip](https://www.7-zip.org/)** as well.
 
 2️⃣ Once downloaded, and depending on the edition you've selected, your downloaded file will look like this:
