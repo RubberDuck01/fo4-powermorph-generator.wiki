@@ -21,7 +21,7 @@ In a nutshell, there's no wrong edition, as the tool's functionality is identica
 ---
 
 ## ❓ I've generated the BodyGen files but cannot patch (update) them?
-💬 You likely didn't load the default body preset XML. Load it using the *Load target body XML* button, [as explained in the guide](PowerMorph)
+💬 You likely didn't load the default body preset XML. Load it using the *Load target body XML* button, [as explained in the guide](PowerMorph).
 
 Alternatively, if you've loaded the default body preset XML and still can't patch the files, it could be possible that you've found a bug. I kindly ask you to visit [🐞 Reporting Bugs and Issues](Report) page and read how to provide a valid bug report.
 
