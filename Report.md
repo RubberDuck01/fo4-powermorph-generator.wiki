@@ -26,7 +26,7 @@ Then, write a short title and the detailed description. Generally, the more info
 - *f4ee.log* can be found at: **Documents/My Games/Fallout4/F4SE/f4ee.log**.
 - I'd appreciate it if you could either upload the mentioned files to Issues or copy-paste their contents to external service (such as [Pastebin](https://pastebin.com/), or something similar)
 
-Once you're done with everything, simply hit *Submit new issue* and that's it!
+Once you're done with everything, simply hit *Submit new issue* and that's it! Your report is much appreciated, thanks! 🙏
 
 ---
 
