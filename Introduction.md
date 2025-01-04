@@ -1,37 +1,36 @@
 # ✨ Introduction
 
-First of all, let me welcome you to the official documentation! 🍻
+Welcome to the official documentation! 🍻
 
-This documentation is meant to be as user-friendly as possible. I will try to explain everything I know as simple as possible. All you have to do is read! 😜
+This guide is designed to be as user-friendly as possible. I aim to explain everything I know in simple terms—so all you need to do is read and follow along! 😜
 
-If you don't care about this introduction (and don't want to hear my overall thoughts on this little project), feel free to [skip to the BodyGen explaination](BodyGen). No hard feelings!
+If you're not interested in this introduction or my thoughts on the project, feel free to [skip ahead to the BodyGen explanation](BodyGen). No hard feelings!
 
-## 🤨 Why?
-This tool, **PowerMorph Generator**, is primarily made for my own personal needs. Ever since I first saw BodyGen in action (about 8 years ago on some YouTube video that I can't remember), I've been triggered - I wanted a piece.
+## 🤨 Why Create This Tool?
+**PowerMorph Generator** was created to address my personal needs. Ever since I first saw BodyGen in action - about eight years ago in a YouTube video I can’t even remember - I was hooked. I wanted to try it out myself.
 
-However, the problem is that I didn't understand it whatsoever. The guides that I managed to find online (at the time) weren't particularly useful, and, because of a language barrier, were often poorly explained.
+The problem? I didn’t understand how it worked. The guides I found online back then weren’t particularly helpful and, thanks to language barriers, were often poorly explained.
 
-When I first started messing around with **BodyGen**, I simply couldn't make it work. That one time I got it working, I ended up with oddities hard to explain (well, simple, actually - the very weird-looking NPCs). That's when I understood that BodyGen, as a part of the game, simply isn't meant to be *active* in my load order at the time.
+When I first tried using BodyGen, I couldn't get it to work. The one time I managed to get it running, I ended up with oddities that were hard to ignore. (Okay, let’s be honest - those weird-looking NPCs were downright unsettling.) That’s when I realized BodyGen wasn’t meant to be part of my load order at the time.
 
 ## ⚠️ The Problem
-It's obvious - the already built meshes.
+The issue lies with already-built meshes.
 
-Every outfit, every accessory, heck, even the character's body (whether it's a Player we're talking about or a random NPC) when built in [BodySlide](https://www.nexusmods.com/fallout4/mods/25) builds the **meshes** accordingly to the body preset used. This works extremely well, when you have a single body preset that's used for all the outfits in your game.
+Every outfit, accessory, and even the character's body - whether it’s the player character or a random NPC—gets built in [BodySlide](https://www.nexusmods.com/fallout4/mods/25) according to a specific body preset. This works well if you're using a single body preset for all the outfits in your game.
 
 The downside?
+- Every NPC, every outfit, and every character has the same exact body type. To me, that’s the definition of unimmersive.
 
-- All the NPCs, all the outfits are the same - literally the whole game has that specific body preset. I don't know about you, but to me - it's *unimmersive*.
+While BodyGen can add diversity to NPC bodies, the problem arises when you try to apply BodyGen changes to pre-built meshes. If you've ever wondered why every BodyGen tutorial emphasizes building outfits with the Zeroed Sliders body preset, this is the reason.
 
-Now, **BodyGen** can work with that; but the problem arises when you try it (BodyGen) on those already built meshes. If you ever wondered why every tutorial, every guide on the topic **requires** you to build the outfits with *Zeroed Sliders body preset* - that's why.
-
-Well, fellow traveller, that's the problem for **PowerMorph** to solve! 😉
+Well, fellow traveler, that’s where PowerMorph comes in to save the day! 😉
 
 ## 💡 The Solution
-It's pretty simple and obvious - create a tool that both simplifies the creation of required BodyGen files (more on that in [BodyGen explanation](BodyGen)) and handles/eliminates the old requirement of *Zeroed Presets* meshes.
+The solution is simple yet effective: create a tool that simplifies the creation of BodyGen files (more on this in the [BodyGen explanation](BodyGen)) and eliminates the need for Zeroed Preset meshes.
 
-In other words, enjoy BodyGen's diversity while not touching your existing meshes.
+In short, you get to enjoy BodyGen’s diversity without messing with your existing meshes.
 
-Anyway, enough with my own self-dialogue. The real deal is further, *deeper* within this documentation.
+Enough with my ramblings - let’s dive into the real deal, which lies deeper within this documentation. Let’s get started! 🎉
 
 ---
 
