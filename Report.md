@@ -21,6 +21,7 @@ To create a new GitHub issue, you'll need a GitHub account. Once you have it, he
 </p>
 
 Then, write a short title and the detailed description. Generally, the more info you provide - the better.
+
 ❗ **Important!** For BodyGen-related issues (such as BodyGen not working, or similar), **you must provide 3 files**: both your *morphs.ini* and *templates.ini* (generated and/or patched by PowerMorph) and your *f4ee.log* (LooksMenu log).
 - *f4ee.log* can be found at: **Documents/My Games/Fallout4/F4SE/f4ee.log**.
 - I'd appreciate it if you could either upload the mentioned files to Issues or copy-paste their contents to external service (such as [Pastebin](https://pastebin.com/), or something similar)
