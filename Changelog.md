@@ -6,5 +6,5 @@
 ---
 
 <p align="center">
-  <a href="Home">Return to Home page</a>
+  <a href="Home">Return to Home page</a> / <a href="License">GNU General Public License v3</a>
 </p>
