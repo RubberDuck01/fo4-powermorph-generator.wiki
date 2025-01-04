@@ -31,6 +31,6 @@ Once you're done with everything, simply hit *Submit new issue* and that's it! Y
 ---
 
 <p align="center">
-  Next up: 🤝 Contributions<br>
+  Next up: 🤝 Contributing<br>
   <a href="Home">[X] Return to Home</a> <a href="FAQ"><<< Previous</a> <a href="Contributions">Continue >>></a>
 </p>
