@@ -5,9 +5,8 @@ Here you can find answers (💬) to some of the questions (❓) you might have a
 💬 It totally depends on you.
 
 ✈️ **SC** Edition - Pros (✔️) & Cons (❌):
-- ✔️ **Don't want to install** the [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-- ✔️ Have fast internet connection (bigger file = more network data used)
-- ✔️ Have more available storage on your system (again, bigger file = more storage used)
+- ✔️ Standalone - no requirements
+- ✔️ Futureproof
 - ❌ Slower initial startup (the application takes a bit more time to start)
 - ❌ Archive contains more files, so it might be confusing for users with *lesser* knowledge
 
