@@ -180,6 +180,6 @@ And that's pretty much it - thanks for sticking around this long! 😄
 ---
 
 <p align="center">
-  Next up: 🤷‍♂️ Frequently Asked Questions (FAQ)<br>
+  Next up: 🤷 Frequently Asked Questions (FAQ)<br>
   <a href="Home">[X] Return to Home</a> <a href="Installation"><<< Previous</a> <a href="FAQ">Continue >>></a>
 </p>
