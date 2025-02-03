@@ -162,7 +162,17 @@ Once finished, you will get a notification:
 
 Simply hit *OK* and that's it - you've successfully patched BodyGen files for your body preset! 🥳
 
-### 8️⃣ Finishing Up
+### 8️⃣ (OPTIONAL) Enable & Tweak Unique NPCs
+If the option **Write Unique NPC Lines** was checked when you generated your new BodyGen files, your new *morphs.ini* file will contain additional lines for unique NPCs (female companions).
+
+They are disabled by default, and have to be enabled manually. To do so, simply remove '**#**' at the beginning of the line specifying their source. For example, this is the line for Companion Cait (from vanilla game):
+`# Fallout4.esm|79249=Parallax Body`. Simply change it to `Fallout4.esm|79249=Parallax Body` -> remove '#' before 'Fallout4.esm'.
+
+❗ After '**=**', you must specify the desired body preset. In the example above, I've configured Companion Cait to use '*Parallax Body*' body preset. You must provide a name for the desired body preset that exists in your **templates.ini**!
+
+Once you're done, just save the file and that's it! ✔️
+
+### 9️⃣ Finishing Up
 You can now freely close the PowerMorph Generator - its job is done!
 
 Now, you need to take those two generated (and optionally patched) files and put them inside a new directory. The path should be:
