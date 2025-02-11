@@ -39,7 +39,7 @@ Discover everything you need to know about **BodyGen** in **Fallout 4**, paired 
 - ⚖️ [GNU GENERAL PUBLIC LICENSE V3](License)
 
 ## 🔥 What's New?
-- **v1.0.0**: Initial release of RD's PowerMorph Generator!
+- **v1.0.2**: **Hotfix:** Nexus button opens Nexus mod page
 
 [Check Full Changelog](Changelog)
 
