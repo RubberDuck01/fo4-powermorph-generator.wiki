@@ -1,6 +1,12 @@
 # 📋 PowerMorph Changelog
 
-### v1.0.0 (xx/01/2025)
+### v1.0.2 (10/02/2025)
+- **Hotfix:** Nexus button now opens the Nexus mod page (as intended)
+
+### v1.0.1 (10/02/2025)
+- **Hotfix:** Nexus button temporarily opens my Nexus profile
+
+### v1.0.0 (10/02/2025)
 - Initial release
 
 ---
