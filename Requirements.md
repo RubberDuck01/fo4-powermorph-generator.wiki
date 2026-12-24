@@ -6,14 +6,14 @@
 The functionality of the tool is the same, but its size varies depending on which edition you go for.
 
 ### ✈️ SC - *Self-Contained*
-The **SC** edition contains everything in itself: the tool, the extras, **and the [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) itself**.
+The **SC** edition contains everything in itself: the tool, the extras, **and the [.NET 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) itself**.
 
-With this edition, you don't need to install the [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0), but as a result, the tool is much bigger in file size.
+With this edition, you don't need to install the [.NET 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), but as a result, the tool is much bigger in file size.
 
 - **SC** editions contain '_sc' in their archive filename.
 
 ### 🛩️ FD - *Framework-Dependent*
-This **FD** edition, contains just the binaries for the tool. It's much smaller in file size, compared to **SC** edition, but it requires the [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) to be installed on your system.
+This **FD** edition, contains just the binaries for the tool. It's much smaller in file size, compared to **SC** edition, but it requires the [.NET 10 Desktop Runtime (x86)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) to be installed on your system.
 
 - **FD** editions contain '_fd' in their archive filename.
 
